@@ -1,0 +1,35 @@
+key	es-ES
+::TPatch	Parche de calcomanía
+::GDecalReceiverLayers	Capas receptoras de calcomanías
+::LReceiveDecalLayerTerrain	Terreno
+::LReceiveDecalLayerRoads	Carreteras
+::LReceiveDecalLayerBuildings	Edificios
+::LReceiveDecalLayerVehicles	Vehículos
+::LReceiveDecalLayerCreatures	Criaturas
+::LReceiveDecalLayerOther	Otros
+::LReceiveDecalLayerBit6	Bit 6 (no establecido)
+::LReceiveDecalLayerBit7	Bit 7 (no establecido)
+::LReceiveDecalLayerBit8	Bit 8 (no establecido)
+::LReceiveDecalLayerBit9	Bit 9 (no establecido)
+::LReceiveDecalLayerBit10	Bit 10 (no establecido)
+::LReceiveDecalLayerBit11	Bit 11 (no establecido)
+::LReceiveDecalLayerBit12	Bit 12 (no establecido)
+::LReceiveDecalLayerBit13	Bit 13 (no establecido)
+::LReceiveDecalLayerBit14	Bit 14 (no establecido)
+::LReceiveDecalLayerBit15	Bit 15 (no establecido)
+::LReceiveDecalLayerBit16	Bit 16 (no establecido)
+::LReceiveDecalLayerBit17	Bit 17 (no establecido)
+::LReceiveDecalLayerBit18	Bit 18 (no establecido)
+::LReceiveDecalLayerBit19	Bit 19 (no establecido)
+::LReceiveDecalLayerBit20	Bit 20 (no establecido)
+::LReceiveDecalLayerBit21	Bit 21 (no establecido)
+::LReceiveDecalLayerBit22	Bit 22 (no establecido)
+::LReceiveDecalLayerBit23	Bit 23 (no establecido)
+::LReceiveDecalLayerBit24	Bit 24 (no establecido)
+::LReceiveDecalLayerBit25	Bit 25 (no establecido)
+::LReceiveDecalLayerBit26	Bit 26 (no establecido)
+::LReceiveDecalLayerBit27	Bit 27 (no establecido)
+::LReceiveDecalLayerBit28	Bit 28 (no establecido)
+::LReceiveDecalLayerBit29	Bit 29 (no establecido)
+::LReceiveDecalLayerBit30	Bit 30 (no establecido)
+::LReceiveDecalLayerBit31	Bit 31 (no establecido)

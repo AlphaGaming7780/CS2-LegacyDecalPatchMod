@@ -1,0 +1,35 @@
+key	fr-FR
+::TPatch	Patch d'autocollant
+::GDecalReceiverLayers	Couches réceptrices de décalcomanie
+::LReceiveDecalLayerTerrain	Terrain
+::LReceiveDecalLayerRoads	Routes
+::LReceiveDecalLayerBuildings	Bâtiments
+::LReceiveDecalLayerVehicles	Véhicules
+::LReceiveDecalLayerCreatures	Créatures
+::LReceiveDecalLayerOther	Autres
+::LReceiveDecalLayerBit6	Bit 6 (non défini)
+::LReceiveDecalLayerBit7	Bit 7 (non défini)
+::LReceiveDecalLayerBit8	Bit 8 (non défini)
+::LReceiveDecalLayerBit9	Bit 9 (non défini)
+::LReceiveDecalLayerBit10	Bit 10 (non défini)
+::LReceiveDecalLayerBit11	Bit 11 (non défini)
+::LReceiveDecalLayerBit12	Bit 12 (non défini)
+::LReceiveDecalLayerBit13	Bit 13 (non défini)
+::LReceiveDecalLayerBit14	Bit 14 (non défini)
+::LReceiveDecalLayerBit15	Bit 15 (non défini)
+::LReceiveDecalLayerBit16	Bit 16 (non défini)
+::LReceiveDecalLayerBit17	Bit 17 (non défini)
+::LReceiveDecalLayerBit18	Bit 18 (non défini)
+::LReceiveDecalLayerBit19	Bit 19 (non défini)
+::LReceiveDecalLayerBit20	Bit 20 (non défini)
+::LReceiveDecalLayerBit21	Bit 21 (non défini)
+::LReceiveDecalLayerBit22	Bit 22 (non défini)
+::LReceiveDecalLayerBit23	Bit 23 (non défini)
+::LReceiveDecalLayerBit24	Bit 24 (non défini)
+::LReceiveDecalLayerBit25	Bit 25 (non défini)
+::LReceiveDecalLayerBit26	Bit 26 (non défini)
+::LReceiveDecalLayerBit27	Bit 27 (non défini)
+::LReceiveDecalLayerBit28	Bit 28 (non défini)
+::LReceiveDecalLayerBit29	Bit 29 (non défini)
+::LReceiveDecalLayerBit30	Bit 30 (non défini)
+::LReceiveDecalLayerBit31	Bit 31 (non défini)

@@ -1,0 +1,35 @@
+key	de-DE
+::TPatch	Aufkleberflicken
+::GDecalReceiverLayers	Decal-Empfänger-Schichten
+::LReceiveDecalLayerTerrain	Gelände
+::LReceiveDecalLayerRoads	Straßen
+::LReceiveDecalLayerBuildings	Gebäude
+::LReceiveDecalLayerVehicles	Fahrzeuge
+::LReceiveDecalLayerCreatures	Kreaturen
+::LReceiveDecalLayerOther	Andere
+::LReceiveDecalLayerBit6	Bit 6 (nicht gesetzt)
+::LReceiveDecalLayerBit7	Bit 7 (nicht gesetzt)
+::LReceiveDecalLayerBit8	Bit 8 (nicht gesetzt)
+::LReceiveDecalLayerBit9	Bit 9 (nicht gesetzt)
+::LReceiveDecalLayerBit10	Bit 10 (nicht gesetzt)
+::LReceiveDecalLayerBit11	Bit 11 (nicht gesetzt)
+::LReceiveDecalLayerBit12	Bit 12 (nicht gesetzt)
+::LReceiveDecalLayerBit13	Bit 13 (nicht gesetzt)
+::LReceiveDecalLayerBit14	Bit 14 (nicht gesetzt)
+::LReceiveDecalLayerBit15	Bit 15 (nicht gesetzt)
+::LReceiveDecalLayerBit16	Bit 16 (nicht gesetzt)
+::LReceiveDecalLayerBit17	Bit 17 (nicht gesetzt)
+::LReceiveDecalLayerBit18	Bit 18 (nicht gesetzt)
+::LReceiveDecalLayerBit19	Bit 19 (nicht gesetzt)
+::LReceiveDecalLayerBit20	Bit 20 (nicht gesetzt)
+::LReceiveDecalLayerBit21	Bit 21 (nicht gesetzt)
+::LReceiveDecalLayerBit22	Bit 22 (nicht gesetzt)
+::LReceiveDecalLayerBit23	Bit 23 (nicht gesetzt)
+::LReceiveDecalLayerBit24	Bit 24 (nicht gesetzt)
+::LReceiveDecalLayerBit25	Bit 25 (nicht gesetzt)
+::LReceiveDecalLayerBit26	Bit 26 (nicht gesetzt)
+::LReceiveDecalLayerBit27	Bit 27 (nicht gesetzt)
+::LReceiveDecalLayerBit28	Bit 28 (nicht gesetzt)
+::LReceiveDecalLayerBit29	Bit 29 (nicht gesetzt)
+::LReceiveDecalLayerBit30	Bit 30 (nicht gesetzt)
+::LReceiveDecalLayerBit31	Bit 31 (nicht gesetzt)

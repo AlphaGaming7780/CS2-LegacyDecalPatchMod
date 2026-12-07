@@ -1,0 +1,35 @@
+key	it-IT
+::TPatch	Toppa adesiva
+::GDecalReceiverLayers	Strati riceventi di decalcomania
+::LReceiveDecalLayerTerrain	Terreno
+::LReceiveDecalLayerRoads	Strade
+::LReceiveDecalLayerBuildings	Edifici
+::LReceiveDecalLayerVehicles	Veicoli
+::LReceiveDecalLayerCreatures	Creature
+::LReceiveDecalLayerOther	Altro
+::LReceiveDecalLayerBit6	Bit 6 (non impostato)
+::LReceiveDecalLayerBit7	Bit 7 (non impostato)
+::LReceiveDecalLayerBit8	Bit 8 (non impostato)
+::LReceiveDecalLayerBit9	Bit 9 (non impostato)
+::LReceiveDecalLayerBit10	Bit 10 (non impostato)
+::LReceiveDecalLayerBit11	Bit 11 (non impostato)
+::LReceiveDecalLayerBit12	Bit 12 (non impostato)
+::LReceiveDecalLayerBit13	Bit 13 (non impostato)
+::LReceiveDecalLayerBit14	Bit 14 (non impostato)
+::LReceiveDecalLayerBit15	Bit 15 (non impostato)
+::LReceiveDecalLayerBit16	Bit 16 (non impostato)
+::LReceiveDecalLayerBit17	Bit 17 (non impostato)
+::LReceiveDecalLayerBit18	Bit 18 (non impostato)
+::LReceiveDecalLayerBit19	Bit 19 (non impostato)
+::LReceiveDecalLayerBit20	Bit 20 (non impostato)
+::LReceiveDecalLayerBit21	Bit 21 (non impostato)
+::LReceiveDecalLayerBit22	Bit 22 (non impostato)
+::LReceiveDecalLayerBit23	Bit 23 (non impostato)
+::LReceiveDecalLayerBit24	Bit 24 (non impostato)
+::LReceiveDecalLayerBit25	Bit 25 (non impostato)
+::LReceiveDecalLayerBit26	Bit 26 (non impostato)
+::LReceiveDecalLayerBit27	Bit 27 (non impostato)
+::LReceiveDecalLayerBit28	Bit 28 (non impostato)
+::LReceiveDecalLayerBit29	Bit 29 (non impostato)
+::LReceiveDecalLayerBit30	Bit 30 (non impostato)
+::LReceiveDecalLayerBit31	Bit 31 (non impostato)

@@ -1,0 +1,35 @@
+key	ru-RU
+::TPatch	Нашивка-наклейка
+::GDecalReceiverLayers	Слои приемника декалей
+::LReceiveDecalLayerTerrain	Рельеф
+::LReceiveDecalLayerRoads	Дороги
+::LReceiveDecalLayerBuildings	Здания
+::LReceiveDecalLayerVehicles	Транспортные средства
+::LReceiveDecalLayerCreatures	Существа
+::LReceiveDecalLayerOther	Прочее
+::LReceiveDecalLayerBit6	Бит 6 (не установлен)
+::LReceiveDecalLayerBit7	Бит 7 (не установлен)
+::LReceiveDecalLayerBit8	Бит 8 (не установлен)
+::LReceiveDecalLayerBit9	Бит 9 (не установлен)
+::LReceiveDecalLayerBit10	Бит 10 (не установлен)
+::LReceiveDecalLayerBit11	Бит 11 (не установлен)
+::LReceiveDecalLayerBit12	Бит 12 (не установлен)
+::LReceiveDecalLayerBit13	Бит 13 (не установлен)
+::LReceiveDecalLayerBit14	Бит 14 (не установлен)
+::LReceiveDecalLayerBit15	Бит 15 (не установлен)
+::LReceiveDecalLayerBit16	Бит 16 (не установлен)
+::LReceiveDecalLayerBit17	Бит 17 (не установлен)
+::LReceiveDecalLayerBit18	Бит 18 (не установлен)
+::LReceiveDecalLayerBit19	Бит 19 (не установлен)
+::LReceiveDecalLayerBit20	Бит 20 (не установлен)
+::LReceiveDecalLayerBit21	Бит 21 (не установлен)
+::LReceiveDecalLayerBit22	Бит 22 (не установлен)
+::LReceiveDecalLayerBit23	Бит 23 (не установлен)
+::LReceiveDecalLayerBit24	Бит 24 (не установлен)
+::LReceiveDecalLayerBit25	Бит 25 (не установлен)
+::LReceiveDecalLayerBit26	Бит 26 (не установлен)
+::LReceiveDecalLayerBit27	Бит 27 (не установлен)
+::LReceiveDecalLayerBit28	Бит 28 (не установлен)
+::LReceiveDecalLayerBit29	Бит 29 (не установлен)
+::LReceiveDecalLayerBit30	Бит 30 (не установлен)
+::LReceiveDecalLayerBit31	Бит 31 (не установлен)

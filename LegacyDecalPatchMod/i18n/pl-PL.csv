@@ -1,0 +1,35 @@
+key	pl-PL
+::TPatch	Naszywka naklejka
+::GDecalReceiverLayers	Warstwy odbiornika naklejek
+::LReceiveDecalLayerTerrain	Teren
+::LReceiveDecalLayerRoads	Drogi
+::LReceiveDecalLayerBuildings	Budynki
+::LReceiveDecalLayerVehicles	Pojazdy
+::LReceiveDecalLayerCreatures	Istoty
+::LReceiveDecalLayerOther	Inne
+::LReceiveDecalLayerBit6	Bit 6 (nieustawiony)
+::LReceiveDecalLayerBit7	Bit 7 (nieustawiony)
+::LReceiveDecalLayerBit8	Bit 8 (nieustawiony)
+::LReceiveDecalLayerBit9	Bit 9 (nieustawiony)
+::LReceiveDecalLayerBit10	Bit 10 (nieustawiony)
+::LReceiveDecalLayerBit11	Bit 11 (nieustawiony)
+::LReceiveDecalLayerBit12	Bit 12 (nieustawiony)
+::LReceiveDecalLayerBit13	Bit 13 (nieustawiony)
+::LReceiveDecalLayerBit14	Bit 14 (nieustawiony)
+::LReceiveDecalLayerBit15	Bit 15 (nieustawiony)
+::LReceiveDecalLayerBit16	Bit 16 (nieustawiony)
+::LReceiveDecalLayerBit17	Bit 17 (nieustawiony)
+::LReceiveDecalLayerBit18	Bit 18 (nieustawiony)
+::LReceiveDecalLayerBit19	Bit 19 (nieustawiony)
+::LReceiveDecalLayerBit20	Bit 20 (nieustawiony)
+::LReceiveDecalLayerBit21	Bit 21 (nieustawiony)
+::LReceiveDecalLayerBit22	Bit 22 (nieustawiony)
+::LReceiveDecalLayerBit23	Bit 23 (nieustawiony)
+::LReceiveDecalLayerBit24	Bit 24 (nieustawiony)
+::LReceiveDecalLayerBit25	Bit 25 (nieustawiony)
+::LReceiveDecalLayerBit26	Bit 26 (nieustawiony)
+::LReceiveDecalLayerBit27	Bit 27 (nieustawiony)
+::LReceiveDecalLayerBit28	Bit 28 (nieustawiony)
+::LReceiveDecalLayerBit29	Bit 29 (nieustawiony)
+::LReceiveDecalLayerBit30	Bit 30 (nieustawiony)
+::LReceiveDecalLayerBit31	Bit 31 (nieustawiony)

@@ -1,0 +1,35 @@
+key	ko-KR
+::TPatch	데칼 패치
+::GDecalReceiverLayers	데칼 수신 레이어
+::LReceiveDecalLayerTerrain	지형
+::LReceiveDecalLayerRoads	도로
+::LReceiveDecalLayerBuildings	건물
+::LReceiveDecalLayerVehicles	차량
+::LReceiveDecalLayerCreatures	생물
+::LReceiveDecalLayerOther	기타
+::LReceiveDecalLayerBit6	비트 6 (설정 안 됨)
+::LReceiveDecalLayerBit7	비트 7 (설정 안 됨)
+::LReceiveDecalLayerBit8	비트 8 (설정 안 됨)
+::LReceiveDecalLayerBit9	비트 9 (설정 안 됨)
+::LReceiveDecalLayerBit10	비트 10 (설정 안 됨)
+::LReceiveDecalLayerBit11	비트 11 (설정 안 됨)
+::LReceiveDecalLayerBit12	비트 12 (설정 안 됨)
+::LReceiveDecalLayerBit13	비트 13 (설정 안 됨)
+::LReceiveDecalLayerBit14	비트 14 (설정 안 됨)
+::LReceiveDecalLayerBit15	비트 15 (설정 안 됨)
+::LReceiveDecalLayerBit16	비트 16 (설정 안 됨)
+::LReceiveDecalLayerBit17	비트 17 (설정 안 됨)
+::LReceiveDecalLayerBit18	비트 18 (설정 안 됨)
+::LReceiveDecalLayerBit19	비트 19 (설정 안 됨)
+::LReceiveDecalLayerBit20	비트 20 (설정 안 됨)
+::LReceiveDecalLayerBit21	비트 21 (설정 안 됨)
+::LReceiveDecalLayerBit22	비트 22 (설정 안 됨)
+::LReceiveDecalLayerBit23	비트 23 (설정 안 됨)
+::LReceiveDecalLayerBit24	비트 24 (설정 안 됨)
+::LReceiveDecalLayerBit25	비트 25 (설정 안 됨)
+::LReceiveDecalLayerBit26	비트 26 (설정 안 됨)
+::LReceiveDecalLayerBit27	비트 27 (설정 안 됨)
+::LReceiveDecalLayerBit28	비트 28 (설정 안 됨)
+::LReceiveDecalLayerBit29	비트 29 (설정 안 됨)
+::LReceiveDecalLayerBit30	비트 30 (설정 안 됨)
+::LReceiveDecalLayerBit31	비트 31 (설정 안 됨)
