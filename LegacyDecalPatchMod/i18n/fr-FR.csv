@@ -1,16 +1,41 @@
 key	fr-FR
-::TPatch	Patch d'autocollant
+::DApplyDecalReceiverLayers	Reconstruit les matériaux par lots afin que les commutateurs de calque prennent effet dans la ville actuelle sans recharger la sauvegarde.
+::DDecalReceiverLayers	Chaque commutateur active les autocollants sur les maillages étiquetés avec ce bit de couche d'autocollant dans leur matériau. Les changements prennent effet après avoir appuyé sur Appliquer.
+::DPatch	Paramètres qui contrôlent quelles couches de autocollants de maillage peuvent recevoir des autocollants projetés (restaure et étend le comportement antérieur à la 1.7.0).
+::DReceiveDecalLayerBit10	Si activé, les maillages dont le masque de couche de décal inclut le bit 10 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit11	Si activé, les maillages dont le masque de couche de décal inclut le bit 11 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit12	Si activé, les maillages dont le masque de couche de décal inclut le bit 12 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit13	Si activé, les maillages dont le masque de couche de décal inclut le bit 13 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit14	Si activé, les maillages dont le masque de couche de décal inclut le bit 14 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit15	Si activé, les maillages dont le masque de couche de décal inclut le bit 15 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit16	Si activé, les maillages dont le masque de couche de décal inclut le bit 16 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit17	Si activé, les maillages dont le masque de couche de décal inclut le bit 17 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit18	Si activé, les maillages dont le masque de couche de décal inclut le bit 18 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit19	Si activé, les maillages dont le masque de couche de décal inclut le bit 19 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit20	Si activé, les maillages dont le masque de couche de décal inclut le bit 20 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit21	Si activé, les maillages dont le masque de couche de décal inclut le bit 21 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit22	Si activé, les maillages dont le masque de couche de décal inclut le bit 22 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit23	Si activé, les maillages dont le masque de couche de décal inclut le bit 23 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit24	Si activé, les maillages dont le masque de couche de décal inclut le bit 24 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit25	Si activé, les maillages dont le masque de couche de décal inclut le bit 25 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit26	Si activé, les maillages dont le masque de couche de décal inclut le bit 26 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit27	Si activé, les maillages dont le masque de couche de décal inclut le bit 27 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit28	Si activé, les maillages dont le masque de couche de décal inclut le bit 28 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit29	Si activé, les maillages dont le masque de couche de décal inclut le bit 29 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit30	Si activé, les maillages dont le masque de couche de décal inclut le bit 30 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit31	Si activé, les maillages dont le masque de couche de décal inclut le bit 31 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit6	Si activé, les maillages dont le masque de couche de décal inclut le bit 6 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit7	Si activé, les maillages dont le masque de couche de décal inclut le bit 7 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit8	Si activé, les maillages dont le masque de couche de décal inclut le bit 8 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBit9	Si activé, les maillages dont le masque de couche de décal inclut le bit 9 peuvent recevoir des décals. Le jeu ne définit pas de nom de couche standard pour ce bit.
+::DReceiveDecalLayerBuildings	Lorsqu'il est activé, les maillages de la couche Décalques Bâtiments peuvent recevoir des autocollants sur les surfaces des bâtiments (bit 2).
+::DReceiveDecalLayerCreatures	Lorsqu'il est activé, les maillages sur la couche de décals des créatures peuvent recevoir des autocollants (bit 4).
+::DReceiveDecalLayerOther	Lorsqu'il est activé, les maillages sur la couche de calque "Autres" peuvent recevoir des autocollants. Le jeu utilise ceci lorsqu'aucune couche spécifique n'est définie (bit 5).
+::DReceiveDecalLayerRoads	Lorsqu'il est activé, les maillages de la couche d'autocollants de route peuvent recevoir des autocollants, par exemple des marquages de voie sur les surfaces de la route (bit 1).
+::DReceiveDecalLayerTerrain	Lorsqu'il est activé, les maillages de la couche de calques de terrain peuvent recevoir des autocollants projetés (bit 0). Utilisez Appliquer après avoir modifié les commutateurs.
+::DReceiveDecalLayerVehicles	Lorsqu'il est activé, les maillages sur la couche de calques des véhicules peuvent recevoir des autocollants (par exemple, de la saleté sur les voitures). CS2 1.7+ vanilla bloque cela à moins qu'il ne soit activé ici (bit 3).
 ::GDecalReceiverLayers	Couches réceptrices de décalcomanie
-::LReceiveDecalLayerTerrain	Terrain
-::LReceiveDecalLayerRoads	Routes
-::LReceiveDecalLayerBuildings	Bâtiments
-::LReceiveDecalLayerVehicles	Véhicules
-::LReceiveDecalLayerCreatures	Créatures
-::LReceiveDecalLayerOther	Autres
-::LReceiveDecalLayerBit6	Bit 6 (non défini)
-::LReceiveDecalLayerBit7	Bit 7 (non défini)
-::LReceiveDecalLayerBit8	Bit 8 (non défini)
-::LReceiveDecalLayerBit9	Bit 9 (non défini)
+::LApplyDecalReceiverLayers	Appliquer les changements de couches de décal
 ::LReceiveDecalLayerBit10	Bit 10 (non défini)
 ::LReceiveDecalLayerBit11	Bit 11 (non défini)
 ::LReceiveDecalLayerBit12	Bit 12 (non défini)
@@ -33,3 +58,14 @@ key	fr-FR
 ::LReceiveDecalLayerBit29	Bit 29 (non défini)
 ::LReceiveDecalLayerBit30	Bit 30 (non défini)
 ::LReceiveDecalLayerBit31	Bit 31 (non défini)
+::LReceiveDecalLayerBit6	Bit 6 (non défini)
+::LReceiveDecalLayerBit7	Bit 7 (non défini)
+::LReceiveDecalLayerBit8	Bit 8 (non défini)
+::LReceiveDecalLayerBit9	Bit 9 (non défini)
+::LReceiveDecalLayerBuildings	Bâtiments
+::LReceiveDecalLayerCreatures	Créatures
+::LReceiveDecalLayerOther	Autres
+::LReceiveDecalLayerRoads	Routes
+::LReceiveDecalLayerTerrain	Terrain
+::LReceiveDecalLayerVehicles	Véhicules
+::TPatch	Patch d'autocollant

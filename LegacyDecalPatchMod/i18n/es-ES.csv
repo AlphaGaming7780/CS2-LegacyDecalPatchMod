@@ -1,16 +1,41 @@
 key	es-ES
-::TPatch	Parche de calcomanía
+::DApplyDecalReceiverLayers	Reconstruye los materiales por lotes para que los interruptores de capa surtan efecto en la ciudad actual sin recargar la partida.
+::DDecalReceiverLayers	Cada interruptor habilita calcomanías en mallas etiquetadas con ese bit de capa de calcomanía en su material. Los cambios surten efecto después de presionar Aplicar.
+::DPatch	Configuración que controla qué capas de calcomanías de malla pueden recibir calcomanías proyectadas (restaura y extiende el comportamiento anterior a la 1.7.0).
+::DReceiveDecalLayerBit10	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 10 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit11	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 11 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit12	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 12 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit13	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 13 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit14	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 14 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit15	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 15 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit16	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 16 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit17	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 17 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit18	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 18 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit19	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 19 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit20	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 20 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit21	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 21 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit22	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 22 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit23	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 23 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit24	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 24 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit25	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 25 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit26	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 26 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit27	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 27 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit28	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 28 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit29	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 29 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit30	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 30 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit31	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 31 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit6	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 6 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit7	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 7 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit8	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 8 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBit9	Si está activado, las mallas cuya máscara de capa de decal incluye el bit 9 pueden recibir decales. El juego no define un nombre de capa estándar para este bit.
+::DReceiveDecalLayerBuildings	Cuando está habilitado, las mallas en la capa de Edificios pueden recibir calcomanías en las superficies de los edificios (bit 2).
+::DReceiveDecalLayerCreatures	Cuando está habilitado, las mallas en la capa de Criaturas pueden recibir calcomanías (bit 4).
+::DReceiveDecalLayerOther	Cuando está habilitado, las mallas en la capa 'Otros' pueden recibir calcomanías. El juego utiliza esto cuando no se establece una capa específica (bit 5).
+::DReceiveDecalLayerRoads	Cuando está habilitado, las mallas en la capa de calcomanías de carreteras pueden recibir calcomanías, por ejemplo, marcas viales en las superficies de la carretera (bit 1).
+::DReceiveDecalLayerTerrain	Cuando está habilitado, las mallas en la capa de calcomanías del Terreno pueden recibir calcomanías proyectadas (bit 0). Use Aplicar después de cambiar los interruptores.
+::DReceiveDecalLayerVehicles	Cuando está habilitado, las mallas en la capa de calcomanías de Vehículos pueden recibir calcomanías (por ejemplo, suciedad en coches). CS2 1.7+ base bloquea esto a menos que esté habilitado aquí (bit 3).
 ::GDecalReceiverLayers	Capas receptoras de calcomanías
-::LReceiveDecalLayerTerrain	Terreno
-::LReceiveDecalLayerRoads	Carreteras
-::LReceiveDecalLayerBuildings	Edificios
-::LReceiveDecalLayerVehicles	Vehículos
-::LReceiveDecalLayerCreatures	Criaturas
-::LReceiveDecalLayerOther	Otros
-::LReceiveDecalLayerBit6	Bit 6 (no establecido)
-::LReceiveDecalLayerBit7	Bit 7 (no establecido)
-::LReceiveDecalLayerBit8	Bit 8 (no establecido)
-::LReceiveDecalLayerBit9	Bit 9 (no establecido)
+::LApplyDecalReceiverLayers	Aplicar cambios de capas de decal
 ::LReceiveDecalLayerBit10	Bit 10 (no establecido)
 ::LReceiveDecalLayerBit11	Bit 11 (no establecido)
 ::LReceiveDecalLayerBit12	Bit 12 (no establecido)
@@ -33,3 +58,14 @@ key	es-ES
 ::LReceiveDecalLayerBit29	Bit 29 (no establecido)
 ::LReceiveDecalLayerBit30	Bit 30 (no establecido)
 ::LReceiveDecalLayerBit31	Bit 31 (no establecido)
+::LReceiveDecalLayerBit6	Bit 6 (no establecido)
+::LReceiveDecalLayerBit7	Bit 7 (no establecido)
+::LReceiveDecalLayerBit8	Bit 8 (no establecido)
+::LReceiveDecalLayerBit9	Bit 9 (no establecido)
+::LReceiveDecalLayerBuildings	Edificios
+::LReceiveDecalLayerCreatures	Criaturas
+::LReceiveDecalLayerOther	Otros
+::LReceiveDecalLayerRoads	Carreteras
+::LReceiveDecalLayerTerrain	Terreno
+::LReceiveDecalLayerVehicles	Vehículos
+::TPatch	Parche de calcomanía

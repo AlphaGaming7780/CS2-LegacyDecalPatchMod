@@ -1,16 +1,41 @@
 key	pl-PL
-::TPatch	Naszywka naklejka
+::DApplyDecalReceiverLayers	Przebudowuje materiały wsadowe, aby przełączniki warstw miały zastosowanie w bieżącym mieście bez ponownego ładowania zapisu.
+::DDecalReceiverLayers	Każdy przełącznik aktywuje naklejki na siatkach oznaczonych tym bitem warstwy naklejki w swoim materiale. Zmiany wchodzą w życie po naciśnięciu Zastosuj.
+::DPatch	Ustawienia kontrolujące, które warstwy naklejek siatki mogą odbierać naklejki rzutowane (przywraca i rozszerza zachowanie sprzed wersji 1.7.0).
+::DReceiveDecalLayerBit10	Po włączeniu siatki, których maska warstwy decali zawiera bit 10, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit11	Po włączeniu siatki, których maska warstwy decali zawiera bit 11, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit12	Po włączeniu siatki, których maska warstwy decali zawiera bit 12, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit13	Po włączeniu siatki, których maska warstwy decali zawiera bit 13, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit14	Po włączeniu siatki, których maska warstwy decali zawiera bit 14, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit15	Po włączeniu siatki, których maska warstwy decali zawiera bit 15, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit16	Po włączeniu siatki, których maska warstwy decali zawiera bit 16, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit17	Po włączeniu siatki, których maska warstwy decali zawiera bit 17, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit18	Po włączeniu siatki, których maska warstwy decali zawiera bit 18, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit19	Po włączeniu siatki, których maska warstwy decali zawiera bit 19, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit20	Po włączeniu siatki, których maska warstwy decali zawiera bit 20, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit21	Po włączeniu siatki, których maska warstwy decali zawiera bit 21, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit22	Po włączeniu siatki, których maska warstwy decali zawiera bit 22, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit23	Po włączeniu siatki, których maska warstwy decali zawiera bit 23, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit24	Po włączeniu siatki, których maska warstwy decali zawiera bit 24, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit25	Po włączeniu siatki, których maska warstwy decali zawiera bit 25, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit26	Po włączeniu siatki, których maska warstwy decali zawiera bit 26, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit27	Po włączeniu siatki, których maska warstwy decali zawiera bit 27, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit28	Po włączeniu siatki, których maska warstwy decali zawiera bit 28, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit29	Po włączeniu siatki, których maska warstwy decali zawiera bit 29, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit30	Po włączeniu siatki, których maska warstwy decali zawiera bit 30, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit31	Po włączeniu siatki, których maska warstwy decali zawiera bit 31, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit6	Po włączeniu siatki, których maska warstwy decali zawiera bit 6, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit7	Po włączeniu siatki, których maska warstwy decali zawiera bit 7, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit8	Po włączeniu siatki, których maska warstwy decali zawiera bit 8, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBit9	Po włączeniu siatki, których maska warstwy decali zawiera bit 9, mogą odbierać decale. Gra nie definiuje standardowej nazwy warstwy dla tego bitu.
+::DReceiveDecalLayerBuildings	Po włączeniu siatki na warstwie naklejek Budynki mogą otrzymywać naklejki na powierzchniach budynków (bit 2).
+::DReceiveDecalLayerCreatures	Po włączeniu siatki na warstwie Creature mogą otrzymywać naklejki (bit 4).
+::DReceiveDecalLayerOther	Po włączeniu siatki na warstwie 'Inne' mogą otrzymywać naklejki. Gra używa tego, gdy nie jest ustawiona konkretna warstwa (bit 5).
+::DReceiveDecalLayerRoads	Po włączeniu siatki na warstwie naklejek drogowych mogą odbierać naklejki, na przykład oznakowania pasów na nawierzchni drogi (bit 1).
+::DReceiveDecalLayerTerrain	Po włączeniu siatki na warstwie naklejek terenu mogą odbierać projekcje naklejek (bit 0). Użyj Zastosuj po zmianie przełączników.
+::DReceiveDecalLayerVehicles	Po włączeniu siatki na warstwie naklejek pojazdów mogą otrzymywać naklejki (np. brud na samochodach). Vanilla CS2 1.7+ blokuje to domyślnie, chyba że zostanie to tutaj włączone (bit 3).
 ::GDecalReceiverLayers	Warstwy odbiornika naklejek
-::LReceiveDecalLayerTerrain	Teren
-::LReceiveDecalLayerRoads	Drogi
-::LReceiveDecalLayerBuildings	Budynki
-::LReceiveDecalLayerVehicles	Pojazdy
-::LReceiveDecalLayerCreatures	Istoty
-::LReceiveDecalLayerOther	Inne
-::LReceiveDecalLayerBit6	Bit 6 (nieustawiony)
-::LReceiveDecalLayerBit7	Bit 7 (nieustawiony)
-::LReceiveDecalLayerBit8	Bit 8 (nieustawiony)
-::LReceiveDecalLayerBit9	Bit 9 (nieustawiony)
+::LApplyDecalReceiverLayers	Zastosuj zmiany warstw decali
 ::LReceiveDecalLayerBit10	Bit 10 (nieustawiony)
 ::LReceiveDecalLayerBit11	Bit 11 (nieustawiony)
 ::LReceiveDecalLayerBit12	Bit 12 (nieustawiony)
@@ -33,3 +58,14 @@ key	pl-PL
 ::LReceiveDecalLayerBit29	Bit 29 (nieustawiony)
 ::LReceiveDecalLayerBit30	Bit 30 (nieustawiony)
 ::LReceiveDecalLayerBit31	Bit 31 (nieustawiony)
+::LReceiveDecalLayerBit6	Bit 6 (nieustawiony)
+::LReceiveDecalLayerBit7	Bit 7 (nieustawiony)
+::LReceiveDecalLayerBit8	Bit 8 (nieustawiony)
+::LReceiveDecalLayerBit9	Bit 9 (nieustawiony)
+::LReceiveDecalLayerBuildings	Budynki
+::LReceiveDecalLayerCreatures	Istoty
+::LReceiveDecalLayerOther	Inne
+::LReceiveDecalLayerRoads	Drogi
+::LReceiveDecalLayerTerrain	Teren
+::LReceiveDecalLayerVehicles	Pojazdy
+::TPatch	Naszywka naklejka

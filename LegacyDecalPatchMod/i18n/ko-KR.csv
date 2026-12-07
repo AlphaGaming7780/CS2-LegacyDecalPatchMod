@@ -1,16 +1,41 @@
 key	ko-KR
-::TPatch	데칼 패치
+::DApplyDecalReceiverLayers	배치 자료를 다시 구축하여 저장 파일을 다시 로드하지 않고 현재 도시에서 레이어 토글이 적용되도록 합니다.
+::DDecalReceiverLayers	각 토글은 재질의 데칼 레이어 비트로 태그된 메시에 데칼을 활성화합니다. 변경 사항은 '적용'을 누른 후에 적용됩니다.
+::DPatch	프로젝션된 데칼을 수신할 수 있는 메시 데칼 레이어를 제어하는 설정입니다(1.7.0 이전 동작을 복원하고 확장합니다).
+::DReceiveDecalLayerBit10	활성화하면 데칼 레이어 마스크에 비트 10가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit11	활성화하면 데칼 레이어 마스크에 비트 11가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit12	활성화하면 데칼 레이어 마스크에 비트 12가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit13	활성화하면 데칼 레이어 마스크에 비트 13가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit14	활성화하면 데칼 레이어 마스크에 비트 14가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit15	활성화하면 데칼 레이어 마스크에 비트 15가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit16	활성화하면 데칼 레이어 마스크에 비트 16가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit17	활성화하면 데칼 레이어 마스크에 비트 17가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit18	활성화하면 데칼 레이어 마스크에 비트 18가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit19	활성화하면 데칼 레이어 마스크에 비트 19가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit20	활성화하면 데칼 레이어 마스크에 비트 20가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit21	활성화하면 데칼 레이어 마스크에 비트 21가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit22	활성화하면 데칼 레이어 마스크에 비트 22가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit23	활성화하면 데칼 레이어 마스크에 비트 23가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit24	활성화하면 데칼 레이어 마스크에 비트 24가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit25	활성화하면 데칼 레이어 마스크에 비트 25가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit26	활성화하면 데칼 레이어 마스크에 비트 26가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit27	활성화하면 데칼 레이어 마스크에 비트 27가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit28	활성화하면 데칼 레이어 마스크에 비트 28가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit29	활성화하면 데칼 레이어 마스크에 비트 29가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit30	활성화하면 데칼 레이어 마스크에 비트 30가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit31	활성화하면 데칼 레이어 마스크에 비트 31가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit6	활성화하면 데칼 레이어 마스크에 비트 6가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit7	활성화하면 데칼 레이어 마스크에 비트 7가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit8	활성화하면 데칼 레이어 마스크에 비트 8가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBit9	활성화하면 데칼 레이어 마스크에 비트 9가 포함된 메시가 데칼을 받을 수 있습니다. 게임은 이 비트에 대한 표준 레이어 이름을 정의하지 않습니다.
+::DReceiveDecalLayerBuildings	활성화되면 건물 데칼 레이어의 메시가 건물 표면에 데칼을 받을 수 있습니다(비트 2).
+::DReceiveDecalLayerCreatures	활성화되면 크리처 데칼 레이어의 메시에 데칼을 받을 수 있습니다(비트 4).
+::DReceiveDecalLayerOther	활성화되면 Other 데칼 레이어의 메시지에 데칼을 받을 수 있습니다. 게임은 특정 레이어가 설정되지 않은 경우 이를 사용합니다(비트 5).
+::DReceiveDecalLayerRoads	활성화하면 도로 데칼 레이어의 메시가 데칼을 받을 수 있습니다. 예를 들어, 도로 표면의 차선 표시 등입니다(비트 1).
+::DReceiveDecalLayerTerrain	활성화하면 지형 데칼 레이어의 메시가 투영 데칼을 받을 수 있습니다(비트 0). 토글을 변경한 후 적용을 사용하십시오.
+::DReceiveDecalLayerVehicles	활성화하면 차량 데칼 레이어의 메시에 데칼(예: 자동차의 먼지)을 받을 수 있습니다. Vanilla CS2 1.7+는 여기서 활성화하지 않으면 이를 차단합니다(비트 3).
 ::GDecalReceiverLayers	데칼 수신 레이어
-::LReceiveDecalLayerTerrain	지형
-::LReceiveDecalLayerRoads	도로
-::LReceiveDecalLayerBuildings	건물
-::LReceiveDecalLayerVehicles	차량
-::LReceiveDecalLayerCreatures	생물
-::LReceiveDecalLayerOther	기타
-::LReceiveDecalLayerBit6	비트 6 (설정 안 됨)
-::LReceiveDecalLayerBit7	비트 7 (설정 안 됨)
-::LReceiveDecalLayerBit8	비트 8 (설정 안 됨)
-::LReceiveDecalLayerBit9	비트 9 (설정 안 됨)
+::LApplyDecalReceiverLayers	데칼 레이어 변경 적용
 ::LReceiveDecalLayerBit10	비트 10 (설정 안 됨)
 ::LReceiveDecalLayerBit11	비트 11 (설정 안 됨)
 ::LReceiveDecalLayerBit12	비트 12 (설정 안 됨)
@@ -33,3 +58,14 @@ key	ko-KR
 ::LReceiveDecalLayerBit29	비트 29 (설정 안 됨)
 ::LReceiveDecalLayerBit30	비트 30 (설정 안 됨)
 ::LReceiveDecalLayerBit31	비트 31 (설정 안 됨)
+::LReceiveDecalLayerBit6	비트 6 (설정 안 됨)
+::LReceiveDecalLayerBit7	비트 7 (설정 안 됨)
+::LReceiveDecalLayerBit8	비트 8 (설정 안 됨)
+::LReceiveDecalLayerBit9	비트 9 (설정 안 됨)
+::LReceiveDecalLayerBuildings	건물
+::LReceiveDecalLayerCreatures	생물
+::LReceiveDecalLayerOther	기타
+::LReceiveDecalLayerRoads	도로
+::LReceiveDecalLayerTerrain	지형
+::LReceiveDecalLayerVehicles	차량
+::TPatch	데칼 패치

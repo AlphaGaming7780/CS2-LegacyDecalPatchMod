@@ -1,16 +1,41 @@
 key	it-IT
-::TPatch	Toppa adesiva
+::DApplyDecalReceiverLayers	Ricostruisce i materiali in blocco in modo che gli interruttori dei livelli abbiano effetto nella città corrente senza ricaricare il salvataggio.
+::DDecalReceiverLayers	Ogni interruttore abilita gli adesivi sulle mesh contrassegnate con quel bit di livello di adesivo nel loro materiale. Le modifiche hanno effetto solo dopo aver premuto Applica.
+::DPatch	Impostazioni che controllano quali livelli di decal di mesh possono ricevere decal proiettati (ripristina ed estende il comportamento precedente alla 1.7.0).
+::DReceiveDecalLayerBit10	Se attivo, le mesh la cui maschera del livello decal include il bit 10 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit11	Se attivo, le mesh la cui maschera del livello decal include il bit 11 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit12	Se attivo, le mesh la cui maschera del livello decal include il bit 12 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit13	Se attivo, le mesh la cui maschera del livello decal include il bit 13 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit14	Se attivo, le mesh la cui maschera del livello decal include il bit 14 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit15	Se attivo, le mesh la cui maschera del livello decal include il bit 15 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit16	Se attivo, le mesh la cui maschera del livello decal include il bit 16 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit17	Se attivo, le mesh la cui maschera del livello decal include il bit 17 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit18	Se attivo, le mesh la cui maschera del livello decal include il bit 18 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit19	Se attivo, le mesh la cui maschera del livello decal include il bit 19 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit20	Se attivo, le mesh la cui maschera del livello decal include il bit 20 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit21	Se attivo, le mesh la cui maschera del livello decal include il bit 21 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit22	Se attivo, le mesh la cui maschera del livello decal include il bit 22 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit23	Se attivo, le mesh la cui maschera del livello decal include il bit 23 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit24	Se attivo, le mesh la cui maschera del livello decal include il bit 24 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit25	Se attivo, le mesh la cui maschera del livello decal include il bit 25 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit26	Se attivo, le mesh la cui maschera del livello decal include il bit 26 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit27	Se attivo, le mesh la cui maschera del livello decal include il bit 27 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit28	Se attivo, le mesh la cui maschera del livello decal include il bit 28 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit29	Se attivo, le mesh la cui maschera del livello decal include il bit 29 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit30	Se attivo, le mesh la cui maschera del livello decal include il bit 30 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit31	Se attivo, le mesh la cui maschera del livello decal include il bit 31 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit6	Se attivo, le mesh la cui maschera del livello decal include il bit 6 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit7	Se attivo, le mesh la cui maschera del livello decal include il bit 7 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit8	Se attivo, le mesh la cui maschera del livello decal include il bit 8 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBit9	Se attivo, le mesh la cui maschera del livello decal include il bit 9 possono ricevere decal. Il gioco non definisce un nome di livello standard per questo bit.
+::DReceiveDecalLayerBuildings	Quando abilitato, le mesh nello strato Decalchi Edifici possono ricevere decalcomanie sulle superfici degli edifici (bit 2).
+::DReceiveDecalLayerCreatures	Quando abilitato, le mesh nello strato Creature possono ricevere decalcomanie (bit 4).
+::DReceiveDecalLayerOther	Quando abilitato, le mesh sul livello decal "Altri" possono ricevere decalcomanie. Il gioco utilizza questo quando nessun livello specifico è impostato (bit 5).
+::DReceiveDecalLayerRoads	Quando abilitato, le mesh nello strato decalcomanie stradali possono ricevere decalcomanie, ad esempio i segni di corsia sulle superfici stradali (bit 1).
+::DReceiveDecalLayerTerrain	Quando abilitato, le mesh nello strato decal di Terreno possono ricevere decal proiettati (bit 0). Usa Applica dopo aver modificato gli interruttori.
+::DReceiveDecalLayerVehicles	Quando abilitato, le mesh nello strato dei veicoli possono ricevere decalcomanie (ad esempio, sporco sulle auto). CS2 1.7+ vanilla blocca questo a meno che non sia abilitato qui (bit 3).
 ::GDecalReceiverLayers	Strati riceventi di decalcomania
-::LReceiveDecalLayerTerrain	Terreno
-::LReceiveDecalLayerRoads	Strade
-::LReceiveDecalLayerBuildings	Edifici
-::LReceiveDecalLayerVehicles	Veicoli
-::LReceiveDecalLayerCreatures	Creature
-::LReceiveDecalLayerOther	Altro
-::LReceiveDecalLayerBit6	Bit 6 (non impostato)
-::LReceiveDecalLayerBit7	Bit 7 (non impostato)
-::LReceiveDecalLayerBit8	Bit 8 (non impostato)
-::LReceiveDecalLayerBit9	Bit 9 (non impostato)
+::LApplyDecalReceiverLayers	Applica modifiche ai livelli di decal
 ::LReceiveDecalLayerBit10	Bit 10 (non impostato)
 ::LReceiveDecalLayerBit11	Bit 11 (non impostato)
 ::LReceiveDecalLayerBit12	Bit 12 (non impostato)
@@ -33,3 +58,14 @@ key	it-IT
 ::LReceiveDecalLayerBit29	Bit 29 (non impostato)
 ::LReceiveDecalLayerBit30	Bit 30 (non impostato)
 ::LReceiveDecalLayerBit31	Bit 31 (non impostato)
+::LReceiveDecalLayerBit6	Bit 6 (non impostato)
+::LReceiveDecalLayerBit7	Bit 7 (non impostato)
+::LReceiveDecalLayerBit8	Bit 8 (non impostato)
+::LReceiveDecalLayerBit9	Bit 9 (non impostato)
+::LReceiveDecalLayerBuildings	Edifici
+::LReceiveDecalLayerCreatures	Creature
+::LReceiveDecalLayerOther	Altro
+::LReceiveDecalLayerRoads	Strade
+::LReceiveDecalLayerTerrain	Terreno
+::LReceiveDecalLayerVehicles	Veicoli
+::TPatch	Toppa adesiva

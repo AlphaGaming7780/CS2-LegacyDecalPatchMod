@@ -1,16 +1,41 @@
 key	de-DE
-::TPatch	Aufkleberflicken
+::DApplyDecalReceiverLayers	Baut Materialien neu auf, damit die Layer-Umschalter in der aktuellen Stadt ohne Neuladen des Spielstands wirksam werden.
+::DDecalReceiverLayers	Jeder Schalter aktiviert Decals auf Meshes, die mit diesem Decal-Layer-Bit in ihrem Material getaggt sind. Änderungen treten erst nach dem Drücken von Anwenden in Kraft.
+::DPatch	Einstellungen, die steuern, welche Mesh-Decal-Ebenen projizierte Decals empfangen können (stellt das Verhalten vor 1.7.0 wieder her und erweitert es).
+::DReceiveDecalLayerBit10	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 10 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit11	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 11 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit12	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 12 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit13	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 13 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit14	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 14 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit15	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 15 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit16	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 16 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit17	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 17 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit18	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 18 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit19	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 19 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit20	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 20 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit21	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 21 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit22	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 22 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit23	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 23 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit24	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 24 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit25	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 25 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit26	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 26 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit27	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 27 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit28	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 28 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit29	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 29 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit30	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 30 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit31	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 31 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit6	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 6 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit7	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 7 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit8	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 8 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBit9	Wenn aktiviert, können Meshes, deren Decal-Ebenenmaske Bit 9 enthält, Decals empfangen. Das Spiel definiert keinen Standard-Ebenennamen für dieses Bit.
+::DReceiveDecalLayerBuildings	Wenn aktiviert, können Meshes in der Dekal-Schicht Gebäude Dekals auf Gebäudeflächen erhalten (Bit 2).
+::DReceiveDecalLayerCreatures	Wenn aktiviert, können Meshes auf der Creatures-Decal-Ebene Decals empfangen (Bit 4).
+::DReceiveDecalLayerOther	Wenn aktiviert, können Meshes auf der Decal-Ebene "Andere" Decals empfangen. Das Spiel verwendet dies, wenn keine bestimmte Ebene festgelegt ist (Bit 5).
+::DReceiveDecalLayerRoads	Wenn aktiviert, können Meshes in der Decal-Schicht für Straßen Decals empfangen, zum Beispiel Fahrbahnmarkierungen auf Straßenoberflächen (Bit 1).
+::DReceiveDecalLayerTerrain	Wenn aktiviert, können Meshes in der Terrain-Decal-Schicht projizierte Decals empfangen (Bit 0). Verwenden Sie „Anwenden“ nach Änderung der Schalter.
+::DReceiveDecalLayerVehicles	Wenn aktiviert, können Meshes auf der Decal-Ebene der Fahrzeuge Decals erhalten (z. B. Schmutz an Autos). Vanilla CS2 1.7+ blockiert dies, es sei denn, es ist hier aktiviert (Bit 3).
 ::GDecalReceiverLayers	Decal-Empfänger-Schichten
-::LReceiveDecalLayerTerrain	Gelände
-::LReceiveDecalLayerRoads	Straßen
-::LReceiveDecalLayerBuildings	Gebäude
-::LReceiveDecalLayerVehicles	Fahrzeuge
-::LReceiveDecalLayerCreatures	Kreaturen
-::LReceiveDecalLayerOther	Andere
-::LReceiveDecalLayerBit6	Bit 6 (nicht gesetzt)
-::LReceiveDecalLayerBit7	Bit 7 (nicht gesetzt)
-::LReceiveDecalLayerBit8	Bit 8 (nicht gesetzt)
-::LReceiveDecalLayerBit9	Bit 9 (nicht gesetzt)
+::LApplyDecalReceiverLayers	Änderungen der Decal-Schichten anwenden
 ::LReceiveDecalLayerBit10	Bit 10 (nicht gesetzt)
 ::LReceiveDecalLayerBit11	Bit 11 (nicht gesetzt)
 ::LReceiveDecalLayerBit12	Bit 12 (nicht gesetzt)
@@ -33,3 +58,14 @@ key	de-DE
 ::LReceiveDecalLayerBit29	Bit 29 (nicht gesetzt)
 ::LReceiveDecalLayerBit30	Bit 30 (nicht gesetzt)
 ::LReceiveDecalLayerBit31	Bit 31 (nicht gesetzt)
+::LReceiveDecalLayerBit6	Bit 6 (nicht gesetzt)
+::LReceiveDecalLayerBit7	Bit 7 (nicht gesetzt)
+::LReceiveDecalLayerBit8	Bit 8 (nicht gesetzt)
+::LReceiveDecalLayerBit9	Bit 9 (nicht gesetzt)
+::LReceiveDecalLayerBuildings	Gebäude
+::LReceiveDecalLayerCreatures	Kreaturen
+::LReceiveDecalLayerOther	Andere
+::LReceiveDecalLayerRoads	Straßen
+::LReceiveDecalLayerTerrain	Gelände
+::LReceiveDecalLayerVehicles	Fahrzeuge
+::TPatch	Aufkleberflicken

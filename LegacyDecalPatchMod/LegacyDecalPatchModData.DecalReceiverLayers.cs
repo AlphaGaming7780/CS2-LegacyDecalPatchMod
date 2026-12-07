@@ -1,9 +1,15 @@
 using Game.Settings;
+using Game.UI.Widgets;
 
 namespace LegacyDecalPatchMod
 {
     public partial class LegacyDecalPatchModData
     {
+        [SettingsUISection(PatchTab, DecalReceiverLayersSection)]
+        [SettingsUIButtonGroup("applyDecalPatch")]
+        [SettingsUIButton]
+        public bool ApplyDecalReceiverLayers { set => ManagedBatchDecalPatchApplier.Apply(); }
+
         [SettingsUISection(PatchTab, DecalReceiverLayersSection)]
         public bool ReceiveDecalLayerTerrain
         {

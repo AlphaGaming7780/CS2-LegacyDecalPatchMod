@@ -1,14 +1,15 @@
 <Publish>
   <ModId Value="" />
   <DisplayName Value="Legacy Decal Patch" />
-  <ShortDescription Value="Re-enable the decals on additional surfaces that patch 1.7.0 removed support" />
+  <ShortDescription Value="Restore the old decal resolution from before 1.7.0 patch. Allows customization." />
   <LongDescription>**README**</LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <ForumLink Value="" />
-  <ModVersion Value="65534.2026.1207.0546" />
+  <ModVersion Value="65534.2026.1207.0636" />
   <GameVersion Value="1.7.*" />
   <ChangeLog>**CHANGELOG**</ChangeLog>
   <Tag Value="Code Mod" />
+  <Dependency Id="74417" ModVersion="" DisplayName="Unified Icon Library" />
   <ExternalLink Type="github" Url="https://github.com/klyte45/CS2-LegacyDecalPatchMod" />
   <ExternalLink Type="youtube" Url="https://www.youtube.com/Klyte45" />
   <ExternalLink Type="kofi" Url="https://ko-fi.com/klyte45" />

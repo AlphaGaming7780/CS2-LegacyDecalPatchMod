@@ -25,7 +25,13 @@ namespace LegacyDecalPatchMod
         private static bool BeforeGetReceivesDecals(ManagedBatchSystem.MaterialKey __instance, ref bool __result)
         {
             // Vanilla: mask == -1 || (mask & 7) != 0  → Vehicles/Creatures/Other rejected
-            var enabledLayers = LegacyDecalPatchModData.Instance.EnabledDecalReceiverLayerMask;
+            var settings = LegacyDecalPatchModData.Instance;
+            if (settings == null)
+            {
+                return true;
+            }
+
+            var enabledLayers = settings.EnabledDecalReceiverLayerMask;
             __result = __instance.decalLayerMask == -1
                 || (__instance.decalLayerMask & enabledLayers) != 0;
             return false;

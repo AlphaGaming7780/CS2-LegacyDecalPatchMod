@@ -1,16 +1,41 @@
 key	zh-HANT
-::TPatch	貼花補丁
+::DApplyDecalReceiverLayers	重建批次材料，使圖層切換在不重新載入存檔的情況下在當前城市生效。
+::DDecalReceiverLayers	每個開關都會在材質中帶有該貼花層位位的網格上啟用貼花。更改在您按下「套用」後才會生效。
+::DPatch	控制哪些網格貼花層可以接收投影貼花的設定（恢復並擴展了 1.7.0 之前的行為）。
+::DReceiveDecalLayerBit10	啟用後，貼花圖層遮罩包含第 10 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit11	啟用後，貼花圖層遮罩包含第 11 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit12	啟用後，貼花圖層遮罩包含第 12 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit13	啟用後，貼花圖層遮罩包含第 13 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit14	啟用後，貼花圖層遮罩包含第 14 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit15	啟用後，貼花圖層遮罩包含第 15 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit16	啟用後，貼花圖層遮罩包含第 16 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit17	啟用後，貼花圖層遮罩包含第 17 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit18	啟用後，貼花圖層遮罩包含第 18 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit19	啟用後，貼花圖層遮罩包含第 19 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit20	啟用後，貼花圖層遮罩包含第 20 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit21	啟用後，貼花圖層遮罩包含第 21 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit22	啟用後，貼花圖層遮罩包含第 22 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit23	啟用後，貼花圖層遮罩包含第 23 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit24	啟用後，貼花圖層遮罩包含第 24 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit25	啟用後，貼花圖層遮罩包含第 25 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit26	啟用後，貼花圖層遮罩包含第 26 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit27	啟用後，貼花圖層遮罩包含第 27 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit28	啟用後，貼花圖層遮罩包含第 28 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit29	啟用後，貼花圖層遮罩包含第 29 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit30	啟用後，貼花圖層遮罩包含第 30 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit31	啟用後，貼花圖層遮罩包含第 31 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit6	啟用後，貼花圖層遮罩包含第 6 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit7	啟用後，貼花圖層遮罩包含第 7 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit8	啟用後，貼花圖層遮罩包含第 8 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBit9	啟用後，貼花圖層遮罩包含第 9 位的網格可接收貼花。遊戲未為該位定義標準圖層名稱。
+::DReceiveDecalLayerBuildings	啟用後，建築貼花層中的網格可以在建築物表面接收貼花（位 2）。
+::DReceiveDecalLayerCreatures	啟用後，Creatures 貼花層上的網格可以接收貼花（位 4）。
+::DReceiveDecalLayerOther	啟用後，Other 貼花層上的網格可以接收貼花。當未設定特定層時，遊戲會使用此功能（位 5）。
+::DReceiveDecalLayerRoads	啟用後，道路貼花層中的網格可以接收貼花，例如路面上的車道標記（位 1）。
+::DReceiveDecalLayerTerrain	啟用後，地形貼花層中的網格可以接收投影貼花（位 0）。更改開關後請使用套用。
+::DReceiveDecalLayerVehicles	啟用後，車輛貼花層上的網格可以接收貼花（例如汽車上的污垢）。Vanilla CS2 1.7+ 除非在此處啟用，否則會阻止此功能（位 3）。
 ::GDecalReceiverLayers	貼花接收層
-::LReceiveDecalLayerTerrain	地形
-::LReceiveDecalLayerRoads	道路
-::LReceiveDecalLayerBuildings	建築物
-::LReceiveDecalLayerVehicles	車輛
-::LReceiveDecalLayerCreatures	生物
-::LReceiveDecalLayerOther	其他
-::LReceiveDecalLayerBit6	第6位（未設定）
-::LReceiveDecalLayerBit7	第7位（未設定）
-::LReceiveDecalLayerBit8	第8位（未設定）
-::LReceiveDecalLayerBit9	第9位（未設定）
+::LApplyDecalReceiverLayers	套用貼花圖層變更
 ::LReceiveDecalLayerBit10	第10位（未設定）
 ::LReceiveDecalLayerBit11	第11位（未設定）
 ::LReceiveDecalLayerBit12	第12位（未設定）
@@ -33,3 +58,14 @@ key	zh-HANT
 ::LReceiveDecalLayerBit29	第29位（未設定）
 ::LReceiveDecalLayerBit30	第30位（未設定）
 ::LReceiveDecalLayerBit31	第31位（未設定）
+::LReceiveDecalLayerBit6	第6位（未設定）
+::LReceiveDecalLayerBit7	第7位（未設定）
+::LReceiveDecalLayerBit8	第8位（未設定）
+::LReceiveDecalLayerBit9	第9位（未設定）
+::LReceiveDecalLayerBuildings	建築物
+::LReceiveDecalLayerCreatures	生物
+::LReceiveDecalLayerOther	其他
+::LReceiveDecalLayerRoads	道路
+::LReceiveDecalLayerTerrain	地形
+::LReceiveDecalLayerVehicles	車輛
+::TPatch	貼花補丁
