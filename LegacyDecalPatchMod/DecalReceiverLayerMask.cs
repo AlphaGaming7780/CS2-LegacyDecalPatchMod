@@ -10,6 +10,9 @@ namespace LegacyDecalPatchMod
     {
         public const int LayerBitCount = 32;
 
+        /// <summary>Bits 0–5: Terrain, Roads, Buildings, Vehicles, Creatures, Other.</summary>
+        public const int NamedLayersMask = (1 << 6) - 1;
+
         /// <summary>All receiver bits enabled (matches former <c>0xFF</c> behaviour extended to full int).</summary>
         public const int AllLayersMask = -1;
 

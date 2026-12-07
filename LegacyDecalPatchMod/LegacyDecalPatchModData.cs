@@ -12,7 +12,7 @@ namespace LegacyDecalPatchMod
         public const string PatchTab = "Patch";
         public const string DecalReceiverLayersSection = "DecalReceiverLayers";
 
-        private int receiveDecalLayerMask = 0xff;
+        private int receiveDecalLayerMask = DecalReceiverLayerMask.NamedLayersMask;
         
         public static LegacyDecalPatchModData Instance => (LegacyDecalPatchModData) BasicModData.Instance;
 
@@ -37,7 +37,7 @@ namespace LegacyDecalPatchMod
 
         public override void OnSetDefaults()
         {
-            receiveDecalLayerMask = 0xff;
+            receiveDecalLayerMask = DecalReceiverLayerMask.NamedLayersMask;
         }
     }
 }
